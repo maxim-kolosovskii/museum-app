@@ -14,3 +14,6 @@ out
 # Logs and caches
 .eslintcache
 *.log*
+
+# Ignore large videos
+src/renderer/public/videos/
