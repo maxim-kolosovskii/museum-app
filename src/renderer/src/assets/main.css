@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  outline: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none; /* Запрет перетаскивания картинок мышкой */
+  -webkit-tap-highlight-color: transparent !important; /* Убирает подсветку тапа на Android/Touch */
+  -webkit-focus-ring-color: transparent !important; /* Убирает системное кольцо фокуса (синее/оранжевое) */
+}
+
+@font-face {
+  font-family: 'Hermes';
+  src: url('fonts/hermes.woff2') format('woff2'), url('fonts/hermes.woff') format('woff'), url('fonts/hermes.ttf') format('truetype');
+  font-display: swap; /* Уменьшает мерцание текста при загрузке */
+  font-weight: 400;
+  font-style: normal;
+  /* Оптимизация для быстрой загрузки */
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #d9d2b6;
+  background-image: url('img/bg-main.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #d9d2b6;
+  cursor: none;
+  font-family: 'Arial', sans-serif;
+  /* Запрет зума пальцами и лишних скроллов */
+  touch-action: pan-y; 
+}
+
+.title {
+  font-family: 'Hermes', sans-serif;
+}
+
+.btn {
+  background-color: #e2dbbf;
+  background: url('img/bg-btn.jpg') center;
+  background-size: cover;
+  border: 1px solid #1a1a18;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  color: #1a1a18;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: clamp(22px, 1.25vw, 24px);
+  font-weight: bold;
+  min-width: 250px;
+  padding: 15px 50px;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.3s, background 0.3s;
+}
+.btn:active {
+  transform: scale(0.95);
+}
+.btn:focus, 
+.btn:active, 
+.btn:hover {
+  outline: none !important;
+  background-color: darkred;
+}
+
+/* Убираем синеву */
+::selection {
+  background: transparent;
+  color: inherit;
+}
+::-moz-selection {
+  background: transparent;
+  color: inherit;
+}
+
+/* Запрет на перетаскивание всего */
+img, a {
+  -webkit-user-drag: none;
+  -webkit-app-region: no-drag;
+}

@@ -1,0 +1,16 @@
+# Node.js dependencies
+node_modules
+
+# Build outputs
+dist
+out
+
+# IDE/editor settings
+.vscode
+
+# System files
+.DS_Store
+
+# Logs and caches
+.eslintcache
+*.log*
